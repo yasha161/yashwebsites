@@ -606,6 +606,147 @@
       cursor: pointer;
     }
 
+    /* ── Follow Gate Time Card Modal ───────────────────────────── */
+    .gate-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+
+    .gate-backdrop.open {
+      display: flex;
+    }
+
+    .gate-card {
+      width: 100%;
+      max-width: 470px;
+      background: #FFFFFF;
+      border: 3px solid var(--ink);
+      border-radius: 24px;
+      padding: 30px 26px;
+      box-shadow: 12px 12px 0 var(--ink);
+      text-align: center;
+    }
+
+    .gate-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #FEF3C7;
+      color: var(--amber);
+      border: 1.5px solid rgba(217, 119, 6, 0.3);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .gate-card h2 {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .gate-card p {
+      font-size: 14px;
+      color: var(--muted);
+      font-weight: 500;
+      margin-bottom: 22px;
+    }
+
+    .gate-btn-ig {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: var(--ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 15px 20px;
+      border-radius: 12px;
+      box-shadow: 4px 4px 0 var(--cyan);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .gate-btn-ig:hover {
+      background: var(--blue);
+      transform: translate(-1px, -1px);
+    }
+
+    .gate-already {
+      margin-top: 14px;
+      background: none;
+      border: none;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    .gate-already:hover {
+      color: var(--ink);
+    }
+
+    .gate-timer-box {
+      display: none;
+      background: var(--subtle);
+      border: 2px solid var(--ink);
+      border-radius: 14px;
+      padding: 18px;
+      margin-top: 18px;
+    }
+
+    .gate-timer-box.active {
+      display: block;
+    }
+
+    .gate-countdown {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .gate-countdown span {
+      color: var(--cyan);
+      font-size: 18px;
+    }
+
+    .gate-track {
+      width: 100%;
+      height: 10px;
+      background: #E2E8F0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .gate-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, var(--cyan), var(--green));
+      border-radius: 999px;
+      transition: width 0.25s linear;
+    }
+
     /* ── Footer ────────────────────────────────────────────────── */
     footer {
       border-top: 2px solid var(--ink);
@@ -730,6 +871,32 @@
       </div>
     </div>
   </footer>
+
+  <!-- Follow Gate Time Card Modal -->
+  <div id="followGate" class="gate-backdrop" role="dialog" aria-modal="true" aria-labelledby="gateHeading">
+    <div class="gate-card">
+      <div class="gate-pill">🔒 Unlock Free Downloads &amp; Prompts</div>
+      <h2 id="gateHeading">Follow @yashwebsites to Unlock Hub</h2>
+      <p>
+        Saare AI tools, copy-paste prompts aur downloadable PDF guides unlock karne ke liye bas Instagram pe follow karein. Click karne ke 10 second baad page unlock ho jayega!
+      </p>
+      <a id="gateFollowBtn" class="gate-btn-ig" href="https://www.instagram.com/yashwebsites/" target="_blank" rel="noopener">
+        Follow @yashwebsites on Instagram ↗
+      </a>
+      <button id="gateAlreadyBtn" class="gate-already" type="button">
+        Already following? Verify &amp; unlock (10s)
+      </button>
+
+      <div id="gateTimerBox" class="gate-timer-box">
+        <div id="gateCountdown" class="gate-countdown">
+          Verifying follow... Unlocking in <span id="gateSec">10s</span>
+        </div>
+        <div class="gate-track">
+          <div id="gateFill" class="gate-fill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Prompt Modal -->
   <div id="promptModal" class="modal-backdrop" role="dialog" aria-modal="true">
@@ -953,6 +1120,68 @@
 
       renderTabs();
       renderCards();
+
+      // ── Follow Gate 10-Second Unlock Logic ──────────────────────────
+      const UNLOCK_KEY = "yash_hub_unlocked_v1";
+      const followGate = document.getElementById("followGate");
+      const gateFollowBtn = document.getElementById("gateFollowBtn");
+      const gateAlreadyBtn = document.getElementById("gateAlreadyBtn");
+      const gateTimerBox = document.getElementById("gateTimerBox");
+      const gateCountdown = document.getElementById("gateCountdown");
+      const gateSec = document.getElementById("gateSec");
+      const gateFill = document.getElementById("gateFill");
+
+      let unlockInterval = null;
+
+      function startUnlockTimer() {
+        if (unlockInterval) return;
+        gateTimerBox.classList.add("active");
+        gateAlreadyBtn.style.display = "none";
+
+        const TOTAL_MS = 10000;
+        const startedAt = Date.now();
+
+        function tick() {
+          const elapsed = Date.now() - startedAt;
+          const pct = Math.min(100, (elapsed / TOTAL_MS) * 100);
+          const remaining = Math.max(0, Math.ceil((TOTAL_MS - elapsed) / 1000));
+
+          gateFill.style.width = pct + "%";
+          gateSec.textContent = remaining + "s";
+
+          if (elapsed >= TOTAL_MS) {
+            clearInterval(unlockInterval);
+            unlockInterval = null;
+            gateCountdown.innerHTML = '✓ Access Unlocked! Welcome to <span>@yashwebsites</span>';
+            try {
+              localStorage.setItem(UNLOCK_KEY, "1");
+            } catch {}
+            setTimeout(() => {
+              followGate.classList.remove("open");
+            }, 600);
+          }
+        }
+
+        tick();
+        unlockInterval = setInterval(tick, 200);
+      }
+
+      let isUnlocked = false;
+      try {
+        isUnlocked = localStorage.getItem(UNLOCK_KEY) === "1";
+      } catch {}
+
+      if (!isUnlocked) {
+        followGate.classList.add("open");
+      }
+
+      gateFollowBtn.addEventListener("click", () => {
+        startUnlockTimer();
+      });
+
+      gateAlreadyBtn.addEventListener("click", () => {
+        startUnlockTimer();
+      });
     })();
   </script>
 </body>
