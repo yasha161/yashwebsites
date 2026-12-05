@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@yashwebsites — Free Tools, Prompts & PDF Blueprints</title>
+  <meta name="description" content="Download every free AI tool, prompt pack, and PDF blueprint featured in @yashwebsites Reels & YouTube videos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --subtle: #F8FAFC;
+      --ink: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --cyan: #0284C7;
+      --blue: #2563EB;
+      --green: #059669;
+      --amber: #D97706;
+      --red: #DC2626;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(#F1F5F9 1.5px, transparent 1.5px),
+        linear-gradient(90deg, #F1F5F9 1.5px, transparent 1.5px);
+      background-size: 48px 48px;
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ── Top Bar ────────────────────────────────────────────────── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    .brand-tag {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      background: #E0F2FE;
+      color: var(--cyan);
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.6px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-follow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-follow:hover {
+      background: var(--cyan);
+      transform: translateY(-1px);
+    }
+
+    /* ── Hero ───────────────────────────────────────────────────── */
+    .hero {
+      padding: 48px 0 28px;
+      text-align: center;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #FFFFFF;
+      border: 1.5px solid var(--ink);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .hero-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 54px);
+      font-weight: 800;
+      letter-spacing: -1.4px;
+      line-height: 1.08;
+      margin-bottom: 14px;
+    }
+
+    .hero-sub {
+      font-size: clamp(15px, 2vw, 18px);
+      color: var(--muted);
+      max-width: 640px;
+      margin: 0 auto 28px;
+      font-weight: 500;
+    }
+
+    /* ── Search + Quick Keywords ───────────────────────────────── */
+    .search-box {
+      max-width: 620px;
+      margin: 0 auto 16px;
+      position: relative;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 15px 20px 15px 46px;
+      border: 2.5px solid var(--ink);
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      background: #FFFFFF;
+      color: var(--ink);
+      box-shadow: 5px 5px 0 var(--ink);
+      outline: none;
+      transition: transform 0.15s ease;
+    }
+
+    .search-input:focus {
+      transform: translate(-1px, -1px);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .quick-keys {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 30px;
+    }
+
+    .quick-label {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+
+    .key-chip {
+      border: 1.5px solid var(--border);
+      background: #FFFFFF;
+      color: var(--ink);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .key-chip:hover {
+      border-color: var(--ink);
+      background: #F1F5F9;
+    }
+
+    /* ── Category Tabs ─────────────────────────────────────────── */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 34px;
+    }
+
+    .tab-btn {
+      border: 2px solid var(--ink);
+      background: #FFFFFF;
+      color: var(--ink);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      background: #F1F5F9;
+    }
+
+    .tab-btn.active {
+      background: var(--ink);
+      color: #FFFFFF;
+      box-shadow: 3px 3px 0 var(--cyan);
+    }
+
+    .tab-count {
+      font-size: 11px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.08);
+    }
+
+    .tab-btn.active .tab-count {
+      background: rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+    }
+
+    /* ── Sections & Grids ──────────────────────────────────────── */
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 18px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.4px;
+    }
+
+    .section-note {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+
+    @media (max-width: 720px) {
+      .grid { grid-template-columns: 1fr; }
+      .brand-tag { display: none; }
+      .btn-follow { font-size: 12px; padding: 8px 14px; white-space: nowrap; }
+    }
+
+    /* ── Resource Card ─────────────────────────────────────────── */
+    .card {
+      background: #FFFFFF;
+      border: 2.5px solid var(--ink);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 7px 7px 0 var(--ink);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      transition: transform 0.16s ease;
+    }
+
+    .card:hover {
+      transform: translate(-2px, -2px);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .badge-cat {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #E0F2FE;
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .badge-key {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #0F172A;
+      color: #FACC15;
+      letter-spacing: 0.6px;
+    }
+
+    .card h3 {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .tools-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .tool-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      background: var(--subtle);
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 8px;
+      transition: all 0.15s ease;
+    }
+
+    .tool-link:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+      background: #F0F9FF;
+    }
+
+    .tool-tag {
+      font-size: 10px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      padding-top: 14px;
+      border-top: 1.5px dashed var(--border);
+    }
+
+    .btn-pdf {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      background: var(--ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 12px 16px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-pdf:hover {
+      background: var(--cyan);
+    }
+
+    .btn-pdf span.meta {
+      font-size: 11px;
+      opacity: 0.8;
+      font-weight: 600;
+    }
+
+    .btn-prompt {
+      width: 100%;
+      background: #FFFFFF;
+      border: 1.5px solid var(--ink);
+      color: var(--ink);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn-prompt:hover {
+      background: #F1F5F9;
+    }
+
+    /* ── Coming Soon Cards ─────────────────────────────────────── */
+    .card.soon {
+      background: #F8FAFC;
+      border-style: dashed;
+      border-color: #64748B;
+      box-shadow: 5px 5px 0 #CBD5E1;
+    }
+
+    .badge-soon {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #FEF3C7;
+      color: var(--amber);
+      border: 1px solid rgba(217, 119, 6, 0.25);
+    }
+
+    .soon-drop {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .btn-notify {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      background: #FFFFFF;
+      border: 1.5px solid var(--ink);
+      color: var(--ink);
+      text-decoration: none;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 10px;
+    }
+
+    .btn-notify:hover {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 40px 20px;
+      background: #FFFFFF;
+      border: 2px dashed var(--border);
+      border-radius: 18px;
+      margin-bottom: 40px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* ── Prompt Modal ──────────────────────────────────────────── */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      width: 100%;
+      max-width: 680px;
+      background: #FFFFFF;
+      border: 2.5px solid var(--ink);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 10px 10px 0 var(--ink);
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      gap: 12px;
+    }
+
+    .modal-title {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .modal-close {
+      border: 1.5px solid var(--ink);
+      background: #FFFFFF;
+      color: var(--ink);
+      font-weight: 800;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .modal-code {
+      background: #0F172A;
+      color: #E2E8F0;
+      padding: 16px;
+      border-radius: 12px;
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 13px;
+      line-height: 1.55;
+      white-space: pre-wrap;
+      max-height: 55vh;
+      overflow-y: auto;
+      margin-bottom: 16px;
+    }
+
+    .modal-copy {
+      width: 100%;
+      background: var(--cyan);
+      color: #FFFFFF;
+      border: none;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 13px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    /* ── Footer ────────────────────────────────────────────────── */
+    footer {
+      border-top: 2px solid var(--ink);
+      background: #FFFFFF;
+      padding: 28px 0;
+      margin-top: 20px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+    }
+
+    .footer-links a {
+      color: var(--ink);
+      text-decoration: none;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+    }
+
+    .footer-links a:hover {
+      color: var(--cyan);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap nav-inner">
+      <a href="#" class="brand">
+        <!-- Walking Cat Emblem SVG -->
+        <svg width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M12 42C14 36 18 32 26 32C32 32 38 34 44 36C50 38 54 42 54 46C54 50 48 52 40 52C28 52 18 50 14 46L12 42Z" fill="#0F172A" />
+          <circle cx="16" cy="28" r="9.5" fill="#0F172A" />
+          <path d="M12 33 Q17 36 21 33" stroke="#DC2626" stroke-width="2.5" fill="none" />
+          <circle cx="17" cy="35" r="2.5" fill="#F59E0B" />
+          <ellipse cx="13" cy="27" rx="2" ry="2.8" fill="#FDE047" />
+          <polygon points="10,21 13,11 18,21" fill="#0F172A" />
+          <polygon points="16,21 21,11 25,21" fill="#0F172A" />
+        </svg>
+        <span class="brand-name">@yashwebsites</span>
+        <span class="brand-tag">RESOURCE HUB</span>
+      </a>
+      <div class="nav-actions">
+        <a id="igTopLink" href="https://www.instagram.com/yashwebsites/" target="_blank" rel="noopener" class="btn-follow">
+          Follow on Instagram ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-pill">
+        <span class="hero-dot"></span>
+        All Reel Tools, Prompts &amp; Free PDF Blueprints
+      </div>
+      <h1>Har Video Ka Material.<br />Categorized &amp; Ready to Download.</h1>
+      <p class="hero-sub">
+        Jo bhi AI tool, prompt pack aur blueprint aapne meri reels ya 16:9 videos me dekha — woh sab yahan category-wise download ke liye available hai.
+      </p>
+
+      <div class="search-box">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input id="searchInput" class="search-input" type="text" placeholder="Search keyword from reel (e.g. JARVIS, SKETCH, TINYWOW, 3D)..." />
+      </div>
+
+      <div class="quick-keys">
+        <span class="quick-label">Reel Keywords:</span>
+        <button class="key-chip" data-key="JARVIS">JARVIS</button>
+        <button class="key-chip" data-key="SKETCH">SKETCH</button>
+        <button class="key-chip" data-key="TINYWOW">TINYWOW</button>
+        <button class="key-chip" data-key="3D">3D</button>
+        <button class="key-chip" data-key="">Reset</button>
+      </div>
+
+      <div id="categoryTabs" class="tabs"></div>
+    </section>
+
+    <!-- Live Resources Section -->
+    <section id="liveSection">
+      <div class="section-head">
+        <h2 class="section-title">Available Downloads &amp; Tools</h2>
+        <span id="liveCountNote" class="section-note">Showing all live resources</span>
+      </div>
+      <div id="liveGrid" class="grid"></div>
+      <div id="emptyLive" class="empty-state" style="display:none;">
+        Koi matching tool ya PDF nahi mila. Search clear karein ya category switch karein.
+      </div>
+    </section>
+
+    <!-- Coming Soon Section -->
+    <section id="soonSection">
+      <div class="section-head">
+        <h2 class="section-title">Next Reels — Coming Soon</h2>
+        <span class="section-note">Agli reels aate hi unke PDFs &amp; links yahan unlock ho jayenge</span>
+      </div>
+      <div id="soonGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>© 2026 @yashwebsites • Built by Yash Arora — Web Dev, AI Workflows &amp; Free Tools</div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/yashwebsites/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.youtube.com/@yashwebsites" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Prompt Modal -->
+  <div id="promptModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modalTitle" class="modal-title">Prompt</h3>
+        <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+      </div>
+      <pre id="modalCode" class="modal-code"></pre>
+      <button id="modalCopyBtn" class="modal-copy">📋 Copy Prompt to Clipboard</button>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script>
+    (function () {
+      const data = window.YASH_HUB_DATA;
+      let activeCategory = "all";
+      let searchQuery = "";
+
+      const tabsEl = document.getElementById("categoryTabs");
+      const liveGrid = document.getElementById("liveGrid");
+      const soonGrid = document.getElementById("soonGrid");
+      const liveSection = document.getElementById("liveSection");
+      const soonSection = document.getElementById("soonSection");
+      const emptyLive = document.getElementById("emptyLive");
+      const liveCountNote = document.getElementById("liveCountNote");
+      const searchInput = document.getElementById("searchInput");
+
+      // Modal refs
+      const modal = document.getElementById("promptModal");
+      const modalTitle = document.getElementById("modalTitle");
+      const modalCode = document.getElementById("modalCode");
+      const modalClose = document.getElementById("modalClose");
+      const modalCopyBtn = document.getElementById("modalCopyBtn");
+
+      function getCountForCategory(catId) {
+        if (catId === "all") return data.resources.length + data.comingSoon.length;
+        if (catId === "coming-soon") return data.comingSoon.length;
+        return data.resources.filter((r) => r.category === catId).length;
+      }
+
+      function renderTabs() {
+        tabsEl.innerHTML = data.categories
+          .map((cat) => {
+            const isActive = activeCategory === cat.id;
+            const count = getCountForCategory(cat.id);
+            return `
+              <button class="tab-btn ${isActive ? "active" : ""}" data-cat="${cat.id}">
+                <span>${cat.label}</span>
+                <span class="tab-count">${count}</span>
+              </button>
+            `;
+          })
+          .join("");
+
+        tabsEl.querySelectorAll(".tab-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            activeCategory = btn.getAttribute("data-cat");
+            renderTabs();
+            renderCards();
+          });
+        });
+      }
+
+      function matchesSearch(item) {
+        if (!searchQuery) return true;
+        const q = searchQuery.toLowerCase();
+        const hay = [
+          item.title,
+          item.description,
+          item.keyword,
+          item.categoryLabel,
+          ...(item.tools ? item.tools.map((t) => t.name) : []),
+        ]
+          .join(" ")
+          .toLowerCase();
+        return hay.includes(q);
+      }
+
+      function renderCards() {
+        const showOnlySoon = activeCategory === "coming-soon";
+
+        const filteredLive = showOnlySoon
+          ? []
+          : data.resources.filter(
+              (r) =>
+                (activeCategory === "all" || r.category === activeCategory) &&
+                matchesSearch(r)
+            );
+
+        const filteredSoon = data.comingSoon.filter(
+          (s) =>
+            (activeCategory === "all" ||
+              activeCategory === "coming-soon" ||
+              s.category === activeCategory) &&
+            matchesSearch(s)
+        );
+
+        // Live section visibility & cards
+        liveSection.style.display = showOnlySoon ? "none" : "block";
+        liveCountNote.textContent = `${filteredLive.length} live guide${filteredLive.length === 1 ? "" : "s"} & PDFs ready`;
+        emptyLive.style.display = !showOnlySoon && filteredLive.length === 0 ? "block" : "none";
+
+        liveGrid.innerHTML = filteredLive
+          .map(
+            (r) => `
+            <article class="card">
+              <div>
+                <div class="card-top">
+                  <span class="badge-cat">${r.categoryLabel}</span>
+                  <span class="badge-key">KEYWORD: ${r.keyword}</span>
+                </div>
+                <div style="margin-top:12px;">
+                  <h3>${r.title}</h3>
+                  <p>${r.description}</p>
+                </div>
+                <div class="tools-wrap">
+                  ${r.tools
+                    .map(
+                      (t) => `
+                    <a class="tool-link" href="${t.url}" target="_blank" rel="noopener">
+                      <span>${t.name} ↗</span>
+                      <span class="tool-tag">(${t.tag})</span>
+                    </a>
+                  `
+                    )
+                    .join("")}
+                </div>
+              </div>
+
+              <div class="card-actions">
+                <a class="btn-pdf" href="${r.pdf.file}" download>
+                  <span>⬇ ${r.pdf.label}</span>
+                  <span class="meta">${r.pdf.size}</span>
+                </a>
+                ${
+                  r.promptText
+                    ? `<button class="btn-prompt" data-id="${r.id}">📋 View / Copy Exact Prompt</button>`
+                    : ""
+                }
+              </div>
+            </article>
+          `
+          )
+          .join("");
+
+        // Prompt modal handlers
+        liveGrid.querySelectorAll(".btn-prompt").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const item = data.resources.find((r) => r.id === btn.getAttribute("data-id"));
+            if (!item) return;
+            modalTitle.textContent = item.promptTitle || item.title;
+            modalCode.textContent = item.promptText;
+            modalCopyBtn.textContent = "📋 Copy Prompt to Clipboard";
+            modal.classList.add("open");
+          });
+        });
+
+        // Coming Soon section
+        soonSection.style.display = filteredSoon.length > 0 ? "block" : "none";
+        soonGrid.innerHTML = filteredSoon
+          .map(
+            (s) => `
+            <article class="card soon">
+              <div>
+                <div class="card-top">
+                  <span class="badge-cat">${s.categoryLabel}</span>
+                  <span class="badge-soon">⏳ ${s.badge}</span>
+                </div>
+                <div style="margin-top:12px;">
+                  <h3>${s.title}</h3>
+                  <p>${s.description}</p>
+                </div>
+              </div>
+              <div class="card-actions">
+                <div class="soon-drop">
+                  <span>🔒 Material Unlocking Soon</span>
+                  <span style="color:#475569; font-size:11px;">${s.expectedDeliverable}</span>
+                </div>
+                <a class="btn-notify" href="${data.brand.instagramUrl}" target="_blank" rel="noopener">
+                  Follow @yashwebsites for Drop Alert ↗
+                </a>
+              </div>
+            </article>
+          `
+          )
+          .join("");
+      }
+
+      // Search & quick chips
+      searchInput.addEventListener("input", (e) => {
+        searchQuery = e.target.value.trim();
+        renderCards();
+      });
+
+      document.querySelectorAll(".key-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          const val = chip.getAttribute("data-key");
+          searchInput.value = val;
+          searchQuery = val;
+          activeCategory = "all";
+          renderTabs();
+          renderCards();
+        });
+      });
+
+      // Modal close & copy
+      modalClose.addEventListener("click", () => modal.classList.remove("open"));
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) modal.classList.remove("open");
+      });
+      modalCopyBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(modalCode.textContent);
+          modalCopyBtn.textContent = "✓ Copied! Paste in AI Tool";
+        } catch {
+          modalCopyBtn.textContent = "Select & Copy Above";
+        }
+      });
+
+      renderTabs();
+      renderCards();
+    })();
+  </script>
+</body>
+</html>
