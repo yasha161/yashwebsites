@@ -20,6 +20,34 @@ window.YASH_HUB_DATA = {
 
   resources: [
     {
+      id: "ai-design-skill-pack",
+      category: "ai-systems",
+      categoryLabel: "AI Systems & Agents",
+      status: "live",
+      badge: "NEW REEL • SKILL.MD",
+      keyword: "SKILL",
+      title: "3 Tested AI Design Skill Files (Stop Ugly AI UI)",
+      description:
+        "Apne Claude, Gemini ya Cursor me yeh 3 SKILL.md rules add karo — generic purple gradient band karke har website senior designer look me pao.",
+      tools: [
+        { name: "Claude AI", url: "https://claude.ai/", tag: "Skill Support" },
+        { name: "Google AI Studio", url: "https://aistudio.google.com/", tag: "Free System Rules" },
+        { name: "Cursor / Antigravity", url: "https://www.cursor.com/", tag: "AI IDE" },
+      ],
+      pdf: {
+        label: "Download 3 Skill Files Pack (PDF)",
+        file: "downloads/3_AI_Design_Skill_Files_Pack.pdf",
+        size: "A4 3-Skill Pack PDF",
+      },
+      promptTitle: "Master Design SKILL.md (Copy & Paste)",
+      promptText: `# DESIGN_SKILL.md — Clean Studio Aesthetic
+1. Palette: Pure White (#FFFFFF) or Warm Paper (#F7F2E4) background + Deep Ink (#0F172A) text.
+2. Ban generic purple/indigo neon gradients, glowing orbs, and floating SaaS blobs.
+3. Cards: Crisp 2px solid #0F172A borders with sharp offset drop-shadows.
+4. Typography: Pair bold display headlines (tight tracking) with high-contrast clean sans body.
+5. Layout: Mobile-first single column below 720px; zero horizontal overflow.`,
+    },
+    {
       id: "jarvis-workflow",
       category: "ai-systems",
       categoryLabel: "AI Systems & Agents",
