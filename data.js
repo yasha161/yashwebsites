@@ -1,11 +1,11 @@
 // @yashwebsites — Resource Hub Data
-// Nayi reel aur uske tools / PDFs add karne ke liye bas is array me ek new object add karein.
+// Add a new object inside `resources` (or move from `comingSoon`) whenever a new video/reel is published.
 
 window.YASH_HUB_DATA = {
   brand: {
     handle: "@yashwebsites",
     name: "Yash Arora",
-    tagline: "Har reel ke tools, prompts aur downloadable PDF blueprints — ek jagah, 100% free.",
+    tagline: "Free web dev tools, verified AI prompts, and downloadable PDF guides from every reel.",
     instagramUrl: "https://www.instagram.com/yashwebsites/",
     youtubeUrl: "https://www.youtube.com/@yashwebsites",
   },
@@ -26,9 +26,9 @@ window.YASH_HUB_DATA = {
       status: "live",
       badge: "NEW REEL • SKILL.MD",
       keyword: "SKILL",
-      title: "3 Tested AI Design Skill Files (Stop Ugly AI UI)",
+      title: "3 Tested AI Design Skill Files (Pro UI System)",
       description:
-        "Apne Claude, Gemini ya Cursor me yeh 3 SKILL.md rules add karo — generic purple gradient band karke har website senior designer look me pao.",
+        "Add these 3 lightweight SKILL.md rules files to Claude, Gemini, or Cursor so every AI-generated website follows clean studio typography and layout standards.",
       tools: [
         { name: "Claude AI", url: "https://claude.ai/", tag: "Skill Support" },
         { name: "Google AI Studio", url: "https://aistudio.google.com/", tag: "Free System Rules" },
@@ -56,7 +56,7 @@ window.YASH_HUB_DATA = {
       keyword: "JARVIS",
       title: "Personal JARVIS AI Workflow (3 Free Tools)",
       description:
-        "4-5 din ka client website project (47s), personalized proposal email (12s) aur bug-free code review (8s) — bina kisi paid software ke.",
+        "Generate responsive SaaS landing pages (47s), tailored client proposals (12s), and automated code reviews (8s) using official free tiers.",
       tools: [
         { name: "Google Gemini", url: "https://aistudio.google.com/", tag: "UI + Code" },
         { name: "Claude AI", url: "https://claude.ai/", tag: "Code Review + Copy" },
@@ -86,7 +86,7 @@ Review this code like a Staff Engineer before production deploy. Flag runtime cr
       keyword: "SKETCH",
       title: "Paper Sketch / Screenshot to Live Website",
       description:
-        "Kisi bhi rough paper wireframe ya expensive agency website ka screenshot drop karke 30 seconds me clean responsive website code pao — ₹0 cost.",
+        "Turn any rough notebook wireframe or UI screenshot into clean responsive HTML/Tailwind code in 30 seconds inside Google AI Studio.",
       tools: [
         { name: "Google AI Studio", url: "https://aistudio.google.com/", tag: "Free Multimodal" },
         { name: "Tailwind CSS", url: "https://tailwindcss.com/", tag: "Styling" },
@@ -107,15 +107,15 @@ Requirements:
 - Return a complete, self-contained HTML file ready to preview and deploy.`,
     },
     {
-      id: "illegal-websites-p1",
+      id: "tinywow-free-tools",
       category: "free-tools",
       categoryLabel: "Free Utility Websites",
       status: "live",
       badge: "REEL PART 01 • 9:16",
       keyword: "TINYWOW",
-      title: "Illegal Websites Part 1: TinyWow (200+ Free Tools)",
+      title: "TinyWow — 200+ Free Online Utility Tools",
       description:
-        "PDF merge/compress, 1-click background remover, video compressor aur AI writing utilities — ₹4,999/mo subscriptions replace karne wali single website.",
+        "Free browser-based PDF editor, background remover, file compressor, and writing utilities with zero watermarks or forced sign-ups.",
       tools: [
         { name: "TinyWow.com", url: "https://tinywow.com/", tag: "200+ Free Tools" },
       ],
@@ -126,12 +126,12 @@ Requirements:
       },
       promptTitle: "TinyWow Quick Access Summary",
       promptText: `URL: https://tinywow.com
-Cost: ₹0 Free (No Credit Card, No Watermark, No Forced Sign-Up)
+Cost: Free (No Credit Card, No Watermark, No Forced Sign-Up)
 
 Top Categories:
 • PDF Tools: Merge, Split, Compress, Unlock, PDF to Word
 • Image Tools: Background Remover, Object Eraser, Upscaler
-• Video Tools: Compressor, Reel Downloader, GIF Maker, Audio Extract
+• Video Tools: Compressor, GIF Maker, Audio Extract
 • AI Writers: Paragraph Rewriter, Summarizer, Grammar Fix`,
     },
     {
@@ -143,7 +143,7 @@ Top Categories:
       keyword: "3D",
       title: "1-Click 3D Website AI Prompt System",
       description:
-        "Interactive 3D sections, spatial typography aur high-converting agency portfolios banane ka proven AI prompt framework.",
+        "Framework for building interactive 3D hero sections, spatial typography, and studio-grade agency portfolios with AI tools.",
       tools: [
         { name: "v0 by Vercel", url: "https://v0.dev/", tag: "React + 3D UI" },
         { name: "Framer", url: "https://www.framer.com/", tag: "No-Code Motion" },
@@ -168,19 +168,19 @@ Top Categories:
       keyword: "JARVIS LIVE",
       title: "JARVIS Live Step-by-Step Screen Setup",
       description:
-        "Exact screen recording jahan main scratch se Gemini + Claude + automation connect karke live JARVIS workflow test karke dikhaunga.",
-      expectedDeliverable: "Live Setup Video + Automation JSON Template PDF",
+        "Full screen-recorded walkthrough connecting Gemini, Claude, and lightweight automation from scratch.",
+      expectedDeliverable: "Live Setup Video + Workflow Template PDF",
     },
     {
-      id: "illegal-websites-p2",
+      id: "hidden-free-tools-p2",
       category: "free-tools",
       categoryLabel: "Free Utility Websites",
       badge: "COMING SOON // PART 02",
       keyword: "PART 2",
-      title: "Illegal Websites Part 2 — Paid Software Killers",
+      title: "Top Free Alternatives to Paid SaaS Tools (Part 2)",
       description:
-        "3 aur underground free websites jo mehnge paid SaaS aur design subscriptions ka kaam ₹0 me kar deti hain.",
-      expectedDeliverable: "3 Hidden Links + Bookmark Pack PDF",
+        "3 more browser-based open-access web tools for designers and developers to save monthly subscription costs.",
+      expectedDeliverable: "3 Verified Links + Bookmark Pack PDF",
     },
     {
       id: "zero-rupee-challenge",
@@ -188,9 +188,9 @@ Top Categories:
       categoryLabel: "Web Builders & UI",
       badge: "COMING SOON // CHALLENGE",
       keyword: "ZERO",
-      title: "₹0 Website Challenge — Local Business Live Build",
+      title: "Zero-Budget Website Build — Local Business Live Launch",
       description:
-        "Bina domain, hosting aur coding pe ₹1 kharch kiye ek real local business ki complete website live launch karna.",
+        "Building and deploying a fast, responsive website for a real small business on free-tier infrastructure.",
       expectedDeliverable: "Free Template Link + Hosting Checklist PDF",
     },
     {
@@ -199,9 +199,9 @@ Top Categories:
       categoryLabel: "AI Systems & Agents",
       badge: "IN PRODUCTION",
       keyword: "SAAS",
-      title: "Vibe Coding: Prompt Se Full-Stack Web App",
+      title: "Prompt-to-App: Full-Stack Web Dashboard",
       description:
-        "Authentication, database aur live dashboard sirf prompts se build karna — bina boilerplate likhe.",
+        "Structuring prompts and system skills to scaffold clean authentication, database, and UI components reliably.",
       expectedDeliverable: "Starter Prompt Kit + Stack Sheet PDF",
     },
   ],
