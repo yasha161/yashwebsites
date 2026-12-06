@@ -789,12 +789,12 @@
       color: var(--cyan);
     }
 
-    /* ── Red Line Promo Bar + 499 Offer Gift Showcase ────────────── */
+    /* ── Red Line Promo Bar + Matching Gift Box + 5s One-Product Popup ── */
     .red-offer-bar {
       background: #B91C1C;
       color: #FFFFFF;
       border-bottom: 2px solid var(--ink);
-      padding: 9px 16px;
+      padding: 8px 16px;
     }
 
     .red-offer-inner {
@@ -845,195 +845,172 @@
       transform: translate(-1px, -1px);
     }
 
-    .gift-showcase {
-      background: #FFFFFF;
-      border: 2.5px solid var(--ink);
-      border-top: 6px solid #DC2626;
-      border-radius: 22px;
-      padding: 26px;
-      margin-bottom: 42px;
-      box-shadow: 7px 7px 0 var(--ink);
-    }
-
-    .gift-banner-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 18px;
-      padding-bottom: 20px;
-      margin-bottom: 22px;
-      border-bottom: 2px dashed var(--border);
-    }
-
-    .gift-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #FEE2E2;
-      color: #B91C1C;
-      border: 1.5px solid #DC2626;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 11px;
-      font-weight: 800;
-      padding: 4px 12px;
-      border-radius: 999px;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      margin-bottom: 8px;
-    }
-
-    .gift-heading {
-      font-size: clamp(22px, 3vw, 30px);
-      font-weight: 800;
-      letter-spacing: -0.6px;
-      line-height: 1.15;
-    }
-
-    .gift-price-box {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .price-tag {
-      background: #FEF3C7;
-      border: 2px solid var(--ink);
-      border-radius: 14px;
-      padding: 10px 16px;
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
-      box-shadow: 3px 3px 0 var(--ink);
-    }
-
-    .price-old {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--muted);
-      text-decoration: line-through;
-    }
-
-    .price-now {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 24px;
-      font-weight: 800;
-      color: #B91C1C;
-    }
-
-    .btn-wa-main {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #059669;
-      color: #FFFFFF;
-      text-decoration: none;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 14px;
-      font-weight: 700;
-      padding: 13px 20px;
-      border-radius: 12px;
-      border: 2px solid var(--ink);
-      box-shadow: 4px 4px 0 var(--ink);
-      transition: transform 0.15s ease, background 0.15s ease;
-    }
-
-    .btn-wa-main:hover {
-      background: #047857;
-      transform: translate(-1px, -1px);
-    }
-
-    .gift-grid {
+    /* Native-Sized Gift Card Inside Grid */
+    .card-gift-strip {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 12px;
     }
 
-    .gift-card {
-      background: var(--subtle);
-      border: 2px solid var(--ink);
-      border-radius: 16px;
+    .card-gift-thumb {
+      height: 76px;
+      border-radius: 10px;
       overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.15s ease;
-    }
-
-    .gift-card:hover {
-      transform: translateY(-2px);
-    }
-
-    .gift-img-wrap {
-      width: 100%;
-      height: 210px;
+      border: 1.5px solid var(--ink);
       background: #0F172A;
-      border-bottom: 2px solid var(--ink);
-      position: relative;
-      overflow: hidden;
     }
 
-    .gift-img-wrap img {
+    .card-gift-thumb img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
     }
 
-    .gift-price-pill {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      background: #DC2626;
-      color: #FFFFFF;
+    .badge-red-offer {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 800;
       padding: 4px 10px;
-      border-radius: 999px;
-      border: 1.5px solid #FFFFFF;
+      border-radius: 6px;
+      background: #FEE2E2;
+      color: #B91C1C;
+      border: 1px solid #DC2626;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
     }
 
-    .gift-body {
-      padding: 16px;
+    .btn-wa-box {
       display: flex;
-      flex-direction: column;
-      gap: 10px;
-      flex: 1;
-      justify-content: space-between;
-    }
-
-    .gift-body h3 {
-      font-size: 17px;
-      font-weight: 800;
-      color: var(--ink);
-    }
-
-    .gift-body p {
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    .btn-wa-card {
-      display: inline-flex;
       align-items: center;
-      justify-content: center;
-      gap: 6px;
+      justify-content: space-between;
+      gap: 10px;
       width: 100%;
-      background: #0F172A;
+      background: #059669;
       color: #FFFFFF;
       text-decoration: none;
       font-family: 'Space Grotesk', sans-serif;
       font-size: 13px;
       font-weight: 700;
-      padding: 10px 14px;
+      padding: 11px 14px;
       border-radius: 10px;
-      transition: background 0.15s ease;
+      border: 1.5px solid var(--ink);
+      transition: background 0.15s ease, transform 0.12s ease;
     }
 
-    .btn-wa-card:hover {
+    .btn-wa-box:hover {
+      background: #047857;
+      transform: translateY(-1px);
+    }
+
+    /* 5-Second One-Product Popup */
+    .gift-pop-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.68);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 250;
+    }
+
+    .gift-pop-backdrop.open {
+      display: flex;
+    }
+
+    .gift-pop-card {
+      position: relative;
+      width: 100%;
+      max-width: 410px;
+      background: #FFFFFF;
+      border: 3px solid var(--ink);
+      border-top: 6px solid #DC2626;
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 10px 10px 0 var(--ink);
+      text-align: center;
+    }
+
+    .gift-pop-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 2px solid var(--ink);
+      background: #FFFFFF;
+      color: var(--ink);
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 5;
+    }
+
+    .gift-pop-close:hover {
+      background: #FEE2E2;
+      color: #B91C1C;
+    }
+
+    .gift-pop-img {
+      width: 100%;
+      height: 220px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid var(--ink);
+      margin-bottom: 14px;
+      background: #0F172A;
+    }
+
+    .gift-pop-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gift-pop-price-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: #FEF3C7;
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      padding: 5px 14px;
+      margin-bottom: 10px;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .gift-pop-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
       background: #059669;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      padding: 14px 18px;
+      border-radius: 12px;
+      border: 2px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      margin-top: 12px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .gift-pop-btn:hover {
+      background: #047857;
+      transform: translate(-1px, -1px);
     }
   </style>
 </head>
@@ -1109,136 +1086,6 @@
       <div id="categoryTabs" class="tabs"></div>
     </section>
 
-    <!-- Custom 3D Frames & Crochet Studio Offer Showcase (Red Line + 499 Timer + WhatsApp Redirect) -->
-    <section id="giftShopSection" class="gift-showcase" aria-labelledby="giftShowcaseTitle">
-      <div class="gift-banner-top">
-        <div>
-          <div class="gift-badge">✨ Custom Gift Studio • Pan-India Delivery</div>
-          <h2 id="giftShowcaseTitle" class="gift-heading">Custom 3D Miniature Frames &amp; Cozy Crochet</h2>
-          <p style="font-size:14px; color:var(--muted); font-weight:500; margin-top:4px;">
-            Personalized with your photo, names &amp; favorite vibe — order directly on WhatsApp.
-          </p>
-        </div>
-
-        <div class="gift-price-box">
-          <div class="price-tag">
-            <span class="price-old">₹999</span>
-            <span class="price-now">₹499</span>
-            <span style="font-size:12px; font-weight:700; color:var(--muted);">Starts At</span>
-          </div>
-          <span class="offer-timer-pill" style="padding:10px 14px; font-size:14px;">
-            ⏳ <span id="cardOfferTimer">05:59:59</span>
-          </span>
-          <a
-            class="btn-wa-main"
-            href="https://wa.me/919376518564?text=Hi%20Yash!%20I%20want%20to%20order%20a%20Custom%203D%20Frame%20%2F%20Crochet%20Gift%20(Starts%20%E2%82%B9499)."
-            target="_blank"
-            rel="noopener"
-          >
-            WhatsApp +91 93765 18564 ↗
-          </a>
-        </div>
-      </div>
-
-      <div class="gift-grid">
-        <article class="gift-card">
-          <div class="gift-img-wrap">
-            <img src="images/hero_combo_shelf.jpg" alt="Custom 3D Shadow Frame and Crochet Combo" />
-            <span class="gift-price-pill">Starts ₹499</span>
-          </div>
-          <div class="gift-body">
-            <div>
-              <h3>3D Frame + Crochet Shelf Combo</h3>
-              <p>Real layered 3D photo cutout box paired with handmade crochet plushie &amp; flowers.</p>
-            </div>
-            <a class="btn-wa-card" href="https://wa.me/919376518564?text=Hi!%20I%20want%20the%203D%20Frame%20%2B%20Crochet%20Combo%20(Starts%20%E2%82%B9499)." target="_blank" rel="noopener">
-              Order Combo on WhatsApp →
-            </a>
-          </div>
-        </article>
-
-        <article class="gift-card">
-          <div class="gift-img-wrap">
-            <img src="images/custom_couple_room.jpg" alt="LED Couple Room 3D Frame" />
-            <span class="gift-price-pill">Custom Order</span>
-          </div>
-          <div class="gift-body">
-            <div>
-              <h3>LED Couple Shadow-Box Frame</h3>
-              <p>Warm LED strip, custom couple names, special date &amp; mini photo wall inside wooden box.</p>
-            </div>
-            <a class="btn-wa-card" href="https://wa.me/919376518564?text=Hi!%20I%20want%20to%20order%20the%20LED%20Couple%20Shadow-Box%203D%20Frame." target="_blank" rel="noopener">
-              Customize on WhatsApp →
-            </a>
-          </div>
-        </article>
-
-        <article class="gift-card">
-          <div class="gift-img-wrap">
-            <img src="images/deepak_3d_room.jpg" alt="Personalized Name and Hobby 3D Room Frame" />
-            <span class="gift-price-pill">Custom Order</span>
-          </div>
-          <div class="gift-body">
-            <div>
-              <h3>Name &amp; Hobby 3D Room Frame</h3>
-              <p>Custom person cutout with miniature room setup, fav movie/posters &amp; personal props.</p>
-            </div>
-            <a class="btn-wa-card" href="https://wa.me/919376518564?text=Hi!%20I%20want%20a%20Custom%20Name%20%26%20Hobby%203D%20Room%20Frame." target="_blank" rel="noopener">
-              Book This Design →
-            </a>
-          </div>
-        </article>
-
-        <article class="gift-card">
-          <div class="gift-img-wrap">
-            <img src="images/real_crochet_plushie.jpg" alt="Handmade Crochet Plushie" />
-            <span class="gift-price-pill">Starts ₹499</span>
-          </div>
-          <div class="gift-body">
-            <div>
-              <h3>Cozy Crochet Plushie</h3>
-              <p>100% handmade soft yarn amigurumi plushie — pocket-friendly cute desk companion.</p>
-            </div>
-            <a class="btn-wa-card" href="https://wa.me/919376518564?text=Hi!%20I%20want%20to%20order%20a%20Cozy%20Crochet%20Plushie%20(Starts%20%E2%82%B9499)." target="_blank" rel="noopener">
-              Order Plushie on WhatsApp →
-            </a>
-          </div>
-        </article>
-
-        <article class="gift-card">
-          <div class="gift-img-wrap">
-            <img src="images/real_crochet_bouquet.jpg" alt="Handmade Crochet Pink Rose Bouquet" />
-            <span class="gift-price-pill">Starts ₹499</span>
-          </div>
-          <div class="gift-body">
-            <div>
-              <h3>Crochet Rose Bouquet</h3>
-              <p>Everlasting handmade pastel rose bouquet crafted stitch by stitch with love.</p>
-            </div>
-            <a class="btn-wa-card" href="https://wa.me/919376518564?text=Hi!%20I%20want%20to%20order%20the%20Crochet%20Rose%20Bouquet%20(Starts%20%E2%82%B9499)." target="_blank" rel="noopener">
-              Order Bouquet on WhatsApp →
-            </a>
-          </div>
-        </article>
-
-        <article class="gift-card">
-          <div class="gift-img-wrap">
-            <img src="images/zoro_shadow_light.jpg" alt="Wall Shadow Projection Light Frame" />
-            <span class="gift-price-pill">Custom Order</span>
-          </div>
-          <div class="gift-body">
-            <div>
-              <h3>Wall Shadow Projection Frame</h3>
-              <p>Backlit night frame casting dramatic silhouette art across bedroom walls.</p>
-            </div>
-            <a class="btn-wa-card" href="https://wa.me/919376518564?text=Hi!%20I%20want%20a%20Wall%20Shadow%20Projection%20Light%20Frame." target="_blank" rel="noopener">
-              Order Shadow Frame →
-            </a>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <!-- Live Resources Section -->
     <section id="liveSection">
       <div class="section-head">
@@ -1312,6 +1159,35 @@
       </div>
       <pre id="modalCode" class="modal-code"></pre>
       <button id="modalCopyBtn" class="modal-copy">📋 Copy Prompt to Clipboard</button>
+    </div>
+  </div>
+
+  <!-- 5-Second Featured Single-Product Offer Popup (With Side Cut Cross Icon) -->
+  <div id="giftPopup" class="gift-pop-backdrop" role="dialog" aria-modal="true" aria-labelledby="giftPopupTitle">
+    <div class="gift-pop-card">
+      <button id="giftPopupClose" class="gift-pop-close" type="button" aria-label="Close offer popup" title="Close">✕</button>
+      <div class="gift-pop-img">
+        <img src="images/hero_combo_shelf.jpg" alt="Custom 3D Miniature Frame and Crochet Combo" />
+      </div>
+      <div class="gift-pop-price-row">
+        <span style="text-decoration:line-through; color:#64748B; font-size:13px; font-weight:700;">₹999</span>
+        <span style="color:#B91C1C; font-size:20px; font-weight:800;">₹499 Only</span>
+        <span style="background:#0F172A; color:#FDE047; font-size:11.5px; font-weight:700; padding:2px 8px; border-radius:999px;">⏳ <span id="popupOfferTimer">05:59:59</span></span>
+      </div>
+      <h3 id="giftPopupTitle" style="font-size:20px; font-weight:800; letter-spacing:-0.4px; margin-bottom:6px;">
+        Custom 3D Frame &amp; Crochet Gift
+      </h3>
+      <p style="font-size:13px; color:var(--muted); font-weight:500;">
+        Apni photo, naam &amp; handmade crochet plushie/roses ke saath — pan-India delivery.
+      </p>
+      <a
+        class="gift-pop-btn"
+        href="https://wa.me/919376518564?text=Hi%20Yash!%20I%20want%20to%20book%20the%20%E2%82%B9499%20Custom%203D%20Frame%20%26%20Crochet%20Gift!"
+        target="_blank"
+        rel="noopener"
+      >
+        Order on WhatsApp (+91 93765 18564) →
+      </a>
     </div>
   </div>
 
@@ -1406,9 +1282,39 @@
         liveCountNote.textContent = `${filteredLive.length} live guide${filteredLive.length === 1 ? "" : "s"} & PDFs ready`;
         emptyLive.style.display = !showOnlySoon && filteredLive.length === 0 ? "block" : "none";
 
-        liveGrid.innerHTML = filteredLive
-          .map(
-            (r) => `
+        const giftBoxCardHtml =
+          activeCategory === "all" && (!searchQuery || "3d frame crochet gift 499 whatsapp".includes(searchQuery.toLowerCase()))
+            ? `
+            <article class="card" style="border-top: 5px solid #DC2626;">
+              <div>
+                <div class="card-top">
+                  <span class="badge-red-offer">🔥 3D Frames &amp; Crochet</span>
+                  <span class="badge-key">STARTS ₹499</span>
+                </div>
+                <div style="margin-top:12px;">
+                  <h3>Custom 3D Frame &amp; Cozy Crochet</h3>
+                  <p>Personalized 3D photo shadow-box frames, LED room frames &amp; handmade crochet gifts — pan-India shipping.</p>
+                </div>
+                <div class="card-gift-strip">
+                  <div class="card-gift-thumb"><img src="images/hero_combo_shelf.jpg" alt="3D Frame and Crochet Combo" /></div>
+                  <div class="card-gift-thumb"><img src="images/real_crochet_plushie.jpg" alt="Handmade Crochet Plushie" /></div>
+                  <div class="card-gift-thumb"><img src="images/real_crochet_bouquet.jpg" alt="Crochet Rose Bouquet" /></div>
+                </div>
+              </div>
+              <div class="card-actions">
+                <a class="btn-wa-box" href="https://wa.me/919376518564?text=Hi%20Yash!%20I%20saw%20the%20%E2%82%B9499%20Custom%203D%20Frame%20%26%20Crochet%20offer%20on%20your%20website." target="_blank" rel="noopener">
+                  <span>💬 Order on WhatsApp (+91 93765 18564)</span>
+                  <span style="font-size:11px; opacity:0.9;">⏳ <span id="cardOfferTimer">05:59:59</span></span>
+                </a>
+              </div>
+            </article>
+          `
+            : "";
+
+        liveGrid.innerHTML =
+          filteredLive
+            .map(
+              (r) => `
             <article class="card">
               <div>
                 <div class="card-top">
@@ -1446,8 +1352,8 @@
               </div>
             </article>
           `
-          )
-          .join("");
+            )
+            .join("") + giftBoxCardHtml;
 
         // Prompt modal handlers
         liveGrid.querySelectorAll(".btn-prompt").forEach((btn) => {
@@ -1564,6 +1470,7 @@
             } catch {}
             setTimeout(() => {
               followGate.classList.remove("open");
+              scheduleGiftPopup();
             }, 600);
           }
         }
@@ -1572,6 +1479,39 @@
         unlockInterval = setInterval(tick, 200);
       }
 
+      // ── 5-Second Featured One-Product Popup Logic ──────────────────
+      const giftPopup = document.getElementById("giftPopup");
+      const giftPopupClose = document.getElementById("giftPopupClose");
+      const GIFT_POP_KEY = "yash_gift_pop_seen_v1";
+      let giftPopupTimer = null;
+
+      function scheduleGiftPopup() {
+        let alreadySeen = false;
+        try {
+          alreadySeen = sessionStorage.getItem(GIFT_POP_KEY) === "1";
+        } catch {}
+        if (alreadySeen || giftPopupTimer) return;
+
+        giftPopupTimer = setTimeout(() => {
+          if (!followGate.classList.contains("open")) {
+            giftPopup.classList.add("open");
+            try {
+              sessionStorage.setItem(GIFT_POP_KEY, "1");
+            } catch {}
+          }
+        }, 5000);
+      }
+
+      giftPopupClose.addEventListener("click", () => {
+        giftPopup.classList.remove("open");
+      });
+      giftPopup.addEventListener("click", (e) => {
+        if (e.target === giftPopup) giftPopup.classList.remove("open");
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") giftPopup.classList.remove("open");
+      });
+
       let isUnlocked = false;
       try {
         isUnlocked = localStorage.getItem(UNLOCK_KEY) === "1";
@@ -1579,6 +1519,8 @@
 
       if (!isUnlocked) {
         followGate.classList.add("open");
+      } else {
+        scheduleGiftPopup();
       }
 
       gateFollowBtn.addEventListener("click", () => {
@@ -1595,11 +1537,12 @@
           localStorage.setItem(UNLOCK_KEY, "1");
         } catch {}
         followGate.classList.remove("open");
+        scheduleGiftPopup();
       });
 
       // ── 499 Offer Countdown Timer (Rolling 6h Batch Window) ───────
       const topOfferTimerEl = document.getElementById("topOfferTimer");
-      const cardOfferTimerEl = document.getElementById("cardOfferTimer");
+      const popupOfferTimerEl = document.getElementById("popupOfferTimer");
       const OFFER_WINDOW_MS = 6 * 60 * 60 * 1000;
       const OFFER_STORAGE_KEY = "yash_499_offer_end_v1";
 
@@ -1634,8 +1577,10 @@
         const mins = String(Math.floor((totalSec % 3600) / 60)).padStart(2, "0");
         const secs = String(totalSec % 60).padStart(2, "0");
         const formatted = `${hrs}:${mins}:${secs}`;
+        const cardTimerEl = document.getElementById("cardOfferTimer");
         if (topOfferTimerEl) topOfferTimerEl.textContent = formatted;
-        if (cardOfferTimerEl) cardOfferTimerEl.textContent = formatted;
+        if (cardTimerEl) cardTimerEl.textContent = formatted;
+        if (popupOfferTimerEl) popupOfferTimerEl.textContent = formatted;
       }
 
       updateOfferTimers();
