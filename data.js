@@ -20,11 +20,40 @@ window.YASH_HUB_DATA = {
 
   resources: [
     {
+      id: "offline-private-ai",
+      category: "ai-systems",
+      categoryLabel: "AI Systems & Agents",
+      status: "live",
+      badge: "NEW REEL • OFFLINE AI",
+      keyword: "OFFLINE",
+      title: "100% Free & Offline Private AI (Ollama + AnythingLLM)",
+      description:
+        "Run open-source AI models like Llama & Mistral completely offline on your laptop with zero API bills and zero bytes uploaded to the cloud.",
+      tools: [
+        { name: "Ollama", url: "https://ollama.com/", tag: "Offline Model Engine" },
+        { name: "AnythingLLM", url: "https://anythingllm.com/", tag: "Local Chat UI" },
+      ],
+      pdf: {
+        label: "Download 3-Step Offline AI Guide (PDF)",
+        file: "downloads/Ollama_AnythingLLM_Offline_AI_Guide.pdf",
+        size: "A4 3-Step Setup PDF",
+      },
+      promptTitle: "Offline Setup Commands & Workspace Prompt",
+      promptText: `# STEP 1 — Install Ollama (ollama.com) & Pull Model:
+ollama run llama3.2
+
+# STEP 2 — Connect AnythingLLM Desktop (anythingllm.com) to Ollama
+# Drag private PDFs, codebases & notes into your local Workspace.
+
+# STEP 3 — Local RAG System Prompt (Copy & Paste):
+You are my private local research & code assistant. Answer strictly using the embedded documents inside this workspace. Cite the exact filename for every claim and keep answers concise.`,
+    },
+    {
       id: "ai-design-skill-pack",
       category: "ai-systems",
       categoryLabel: "AI Systems & Agents",
       status: "live",
-      badge: "NEW REEL • SKILL.MD",
+      badge: "REEL • SKILL.MD",
       keyword: "SKILL",
       title: "3 Tested AI Design Skill Files (Pro UI System)",
       description:
