@@ -15,10 +15,33 @@ window.YASH_HUB_DATA = {
     { id: "ai-systems", label: "AI Systems & Agents" },
     { id: "web-builders", label: "Web Builders & UI" },
     { id: "free-tools", label: "Free Utility Websites" },
+    { id: "study-guides", label: "Board Study Guides" },
     { id: "coming-soon", label: "Next Reels (Coming Soon)" },
   ],
 
   resources: [
+    {
+      id: "physics-practical-cheat-sheet",
+      category: "study-guides",
+      categoryLabel: "Board Study Guides",
+      status: "live",
+      badge: "NEW REEL • PHYSICS LAB",
+      keyword: "PHYSICS",
+      title: "Class 12 Physics Practical & Viva 30/30 Cheat Sheet",
+      description:
+        "Stop losing practical marks: 3 lab reading checks (Meter Bridge 30-70 cm, Lens zero parallax, Ammeter/Screw Gauge zero error) plus top examiner viva questions.",
+      tools: [
+        { name: "NotebookLM (Free Study AI)", url: "https://notebooklm.google.com/", tag: "Upload Notes & Quiz" },
+        { name: "Olabs Simulator", url: "https://www.olabs.edu.in/", tag: "Virtual Physics Lab" },
+      ],
+      pdf: {
+        label: "Download Physics Cheat Sheet (PDF)",
+        file: "downloads/Class12_Physics_Practical_Viva_Cheat_Sheet.pdf",
+        size: "A4 Lab + Viva PDF",
+      },
+      promptTitle: "Viva Rapid-Fire Practice Prompt (Use with AI)",
+      promptText: `Act as a strict CBSE/RBSE Class 12 Physics external examiner. Quiz me one viva question at a time on Meter Bridge, Convex Lens Parallax, P-N Junction Diode, Galvanometer Conversion, and Least Count/Zero Error. Wait for my answer, grade it out of 5, and give the crisp 1-line lab-ready explanation.`,
+    },
     {
       id: "offline-private-ai",
       category: "ai-systems",
