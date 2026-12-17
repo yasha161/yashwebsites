@@ -21,6 +21,41 @@ window.YASH_HUB_DATA = {
 
   resources: [
     {
+      id: "mcp-usb-c-setup",
+      category: "ai-systems",
+      categoryLabel: "AI Systems & Agents",
+      status: "live",
+      badge: "NEW REEL • MCP USB-C",
+      keyword: "MCP",
+      title: "5-Min MCP Setup Guide (AI's Universal USB-C Cable)",
+      description:
+        "Stop copy-pasting between tabs. Connect Claude or Cursor directly to local folders, Notion/Sheets, and GitHub via 1 open standard (MCP).",
+      tools: [
+        { name: "MCP Official Servers", url: "https://github.com/modelcontextprotocol/servers", tag: "Open Protocol" },
+        { name: "Claude Desktop", url: "https://claude.ai/download", tag: "MCP Host" },
+        { name: "Cursor AI IDE", url: "https://www.cursor.com/", tag: "MCP IDE" },
+      ],
+      pdf: {
+        label: "Download 5-Min MCP Setup (PDF)",
+        file: "downloads/MCP_5Min_Setup_Guide.pdf",
+        size: "A4 Config + Starter PDF",
+      },
+      promptTitle: "Starter MCP Config (claude_desktop_config.json / mcp.json)",
+      promptText: `{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "C:/Users/YOUR_NAME/Documents/AI_Workspace"]
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": { "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_PAT" }
+    }
+  }
+}`,
+    },
+    {
       id: "physics-practical-cheat-sheet",
       category: "study-guides",
       categoryLabel: "Board Study Guides",
