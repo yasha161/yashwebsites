@@ -21,6 +21,35 @@ window.YASH_HUB_DATA = {
 
   resources: [
     {
+      id: "ebook-selling-part1",
+      category: "free-tools",
+      categoryLabel: "Free Utility Websites",
+      status: "live",
+      badge: "NEW REEL • E-BOOK PART 1",
+      keyword: "EBOOK",
+      title: "E-Book Selling Part 1: Create From Scratch (₹0 Stack)",
+      description:
+        "Skip 100-page theory books. Use this 15-25 page 5-step blueprint, Canva A4 PDF setup, and clean font/color rule to build your first ₹199 e-book.",
+      tools: [
+        { name: "Canva (Free A4 PDF)", url: "https://www.canva.com/", tag: "Design + Export" },
+        { name: "Google Docs", url: "https://docs.google.com/", tag: "Draft + Notes" },
+      ],
+      pdf: {
+        label: "Download Part 1 Template Guide (PDF)",
+        file: "downloads/Ebook_Selling_Part1_Template_Guide.pdf",
+        size: "A4 5-Step Blueprint PDF",
+      },
+      promptTitle: "5-Step E-Book Outline Refiner Prompt",
+      promptText: `Turn my rough notes below into a tight, zero-fluff 15-to-20-page e-book outline aimed at solving ONE problem fast. Use this exact 5-step structure:
+1. Problem (2-3 pages)
+2. Common Mistakes (3-4 pages)
+3. Step-by-Step Roadmap (5-8 pages)
+4. Copy-Paste Templates (3-6 pages)
+5. 1-Page Printable Checklist
+
+Notes: [PASTE YOUR RAW NOTES HERE]`,
+    },
+    {
       id: "mcp-usb-c-setup",
       category: "ai-systems",
       categoryLabel: "AI Systems & Agents",
