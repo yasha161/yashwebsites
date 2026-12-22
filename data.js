@@ -21,6 +21,33 @@ window.YASH_HUB_DATA = {
 
   resources: [
     {
+      id: "ebook-selling-part2",
+      category: "free-tools",
+      categoryLabel: "Free Utility Websites",
+      status: "live",
+      badge: "NEW REEL • E-BOOK PART 2",
+      keyword: "SELL",
+      title: "E-Book Selling Part 2: Pricing, UPI Checkout & Auto-Delivery",
+      description:
+        "Turn your Canva PDF into an automatic ₹99–₹199 checkout link with Topmate, Cosmofeed, or Gumroad — instant PDF delivery with zero manual WhatsApp sends.",
+      tools: [
+        { name: "Topmate", url: "https://topmate.io/", tag: "India UPI + Digital" },
+        { name: "Cosmofeed", url: "https://cosmofeed.com/", tag: "Creator Checkout" },
+        { name: "Gumroad", url: "https://gumroad.com/", tag: "Global Cards" },
+      ],
+      pdf: {
+        label: "Download Part 2 Setup Checklist (PDF)",
+        file: "downloads/Ebook_Selling_Part2_Payment_Guide.pdf",
+        size: "A4 Checkout Setup PDF",
+      },
+      promptTitle: "Product Page 3-Bullet Copy Template",
+      promptText: `Write 3 short, trust-building product page bullets for my digital e-book priced at ₹[199]:
+- Bullet 1: Exact problem solved + who it's for
+- Bullet 2: Exact contents (pages, templates, checklist)
+- Bullet 3: Instant delivery & quick win ("Finish in 20 mins")
+Topic: [YOUR E-BOOK TOPIC]`,
+    },
+    {
       id: "ebook-selling-part1",
       category: "free-tools",
       categoryLabel: "Free Utility Websites",
